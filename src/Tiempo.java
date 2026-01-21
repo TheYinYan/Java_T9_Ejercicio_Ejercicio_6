@@ -30,11 +30,11 @@ public class Tiempo {
         return getHoras() + "h " + getMinutos() + "m " + getSegundos() + "s";
     }
 
-    public int suma(int s1) {
-        return this.segundos + s1;
+    public int suma(Tiempo t) {
+        return this.segundos + t.segundos;
     }
 
-    public int resta(int s1) {
-        return this.segundos - s1;
+    public int resta(Tiempo t) {
+        return this.segundos - t.segundos;
     }
 }
